@@ -37,7 +37,7 @@ DATASET = DatasetDefaults(
     secondary_tool=None,
     spatial_neighbors=3,
     niche_neighbors=6,
-    niche_graph_neighbors=24,
+    niche_graph_neighbors=12,
 )
 
 PRESETS = {
